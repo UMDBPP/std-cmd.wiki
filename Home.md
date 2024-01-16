@@ -18,9 +18,9 @@ Not sure what to make this, just needs to be an identifiable byte that indicates
 
 Gives space for 64 commands with space for expansion to 256 or other features (maybe repetition?)
 
-#### Byte 3 - n
+#### Byte 3 - 7
 
-Some variable number of parameters specific to the op code
+Some variable number of parameters (max 5 bytes) specific to the op code
 
 # Commands
 - `nop`: `0x00`

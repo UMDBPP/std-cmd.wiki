@@ -31,8 +31,8 @@ Some variable number of parameters specific to the op code
 - position reporting control/request
 - `term` - flight termination
 
-|   |   |   |   |   |
+| Op Code  |   |   |   |   |
 |---|---|---|---|---|
-|   |   |   |   |   |
+| nop |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |

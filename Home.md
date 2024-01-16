@@ -33,3 +33,5 @@ Some variable number of parameters specific to the op code
 - `ack`: `0x07` - command received, optionally includes response (includes op code)
 - `nack`: `0x08` - command received but not recognized (includes op code)
 - `err`: `0x09` - some error occurred
+- `stat`: `0x0A` - returns diagnostics information
+    -  ID, run time, clock speed, chip version, rom version, software version #

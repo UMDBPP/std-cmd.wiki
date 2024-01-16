@@ -23,13 +23,13 @@ Gives space for 64 commands with space for expansion to 256 or other features (m
 Some variable number of parameters specific to the op code
 
 # Commands
-- `nop`
-- `test`
-- `text` - sends string to target device(s)
-- `vent` - open/close/timed
-- `reset`
-- `pos` - position reporting control/request
-- `term` - flight termination
-- `ack` - command received (includes op code)
-- `nack` - command received but not recognized (includes op code)
-- `err` - some error occurred
+- `nop`: `0x00`
+- `test`: `0x01`
+- `text`: `0x02` - sends string to target device(s)
+- `vent`: `0x03` - open/close/timed
+- `reset`: `0x04`
+- `pos`: `0x05` - position reporting control/request
+- `term`: `0x06` - flight termination
+- `ack`: `0x07` - command received, optionally includes response (includes op code)
+- `nack`: `0x08` - command received but not recognized (includes op code)
+- `err`: `0x09` - some error occurred

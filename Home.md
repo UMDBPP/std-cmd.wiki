@@ -36,6 +36,6 @@ Some variable number of parameters (max 5 bytes) specific to the op code
 - `nack`: `0x08` - command received but not recognized (includes op code)
 - `err`: `0x09` - some error occurred
 - `stat`: `0x0A` - returns diagnostics information
- -  ID, run time, clock speed, chip version, rom version, software version #
+    -  ID, run time, clock speed, chip version, rom version, software version #
 - `get` - get the value of a configuration parameter
 - `set` - set the value of a configuration parameter

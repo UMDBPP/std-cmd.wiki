@@ -30,3 +30,6 @@ Some variable number of parameters specific to the op code
 - `reset`
 - position reporting control/request
 - `term` - flight termination
+- `ack` - command received (includes op code)
+- `nack` - command received but not recognized (includes op code)
+- `err` - some error occurred

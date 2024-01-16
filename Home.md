@@ -18,7 +18,7 @@ Not sure what to make this, just needs to be an identifiable byte that indicates
 
 Gives space for 64 commands with space for expansion to 256 or other features (maybe repetition?)
 
-#### Byte 3 - 7
+#### Byte 3 - 9
 
 Some variable number of parameters (max 5 bytes) specific to the op code
 
@@ -34,4 +34,4 @@ Some variable number of parameters (max 5 bytes) specific to the op code
 - `nack`: `0x08` - command received but not recognized (includes op code)
 - `err`: `0x09` - some error occurred
 - `stat`: `0x0A` - returns diagnostics information
-    -  ID, run time, clock speed, chip version, rom version, software version #
+ -  ID, run time, clock speed, chip version, rom version, software version #

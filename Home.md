@@ -5,7 +5,9 @@ Since the primary delivery method is LoRa features such as error correction, pay
 # Format
 #### Byte 0 - Header
 
-Not sure what to make this, just needs to be an identifiable byte that indicates that the following complies with the standard.
+- `0x42`
+
+Identifiable byte that indicates that the following complies with the standard.
 
 #### Byte 1 - Device ID
 

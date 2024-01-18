@@ -2,7 +2,7 @@ Welcome to the std-cmd wiki! This standard is designed for balloon command and c
 
 Since the primary delivery method is LoRa features such as error correction, payload length, etc. don't need to be built in since LoRa already implements them.
 
-**Note:** A lot of this is written with the RP2040 in mind as that's the current platform I'm working on. The standard should be platform agnostic though.
+> **Note:** A lot of this is written with the RP2040 in mind as that's the current platform I'm working on. The standard should be platform agnostic though.
 
 -- Shipman
 

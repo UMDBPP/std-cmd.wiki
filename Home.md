@@ -30,7 +30,7 @@ Some variable number of parameters (max 5 bytes) specific to the op code
 
 # Commands
 #### `0x00`: `nop`
-I don't really have anything to say about this one.
+No operation.
 
 #### `0x01`: `test`
 The idea here is that this could run specific test sequences to verify device functionality.

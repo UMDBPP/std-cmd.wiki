@@ -35,7 +35,7 @@ No operation.
 #### `0x01`: `test`
 The idea here is that this could run specific test sequences to verify device functionality.
 
-#### `0x02`: `text`
+#### `0x02`: `send`
 Sends string to target device(s). The idea here being that a given device could handle these however appropriate (e.g. you could implement custom commands not defined by this standard).
 
 #### `0x03`: `vent`
@@ -76,3 +76,6 @@ Set the value of a configuration parameter.
 
 #### `0x0D`: `log`
 Log data to log file.
+
+#### `0x0E`: `lstn`
+Listens for strings from other devices. The idea here being that a given device could handle these however appropriate (e.g. you could implement custom commands not defined by this standard).
